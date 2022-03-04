@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.idea/
+.env
+
+# Datasets are downloaded or generated locally (see README)
+01-hadoop-mongodb/data/
+02-scraping-postgres-pyspark/data.csv
+02-scraping-postgres-pyspark/temp.csv
+03-kafka-connect-streaming/dataset/
+03-kafka-connect-streaming/task1/data/*/*.csv
